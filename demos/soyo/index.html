@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="ko" data-type="product">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>산책 미니 크로스백 — 소요 SOYO</title>
+  <meta name="description" content="지갑, 휴대폰, 립밤만 챙겨 나가는 날을 위한 작은 가죽 가방. 소요의 미니 크로스백 「산책」." />
+  <meta name="theme-color" content="#FAF8F4" />
+  <meta name="page-type" content="product" />
+  <meta name="site-kind" content="other" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="소요 SOYO" />
+  <meta property="og:title" content="소요 SOYO · 미니 크로스백 「산책」" />
+  <meta property="og:description" content="가볍게 들고 나가는 작은 가죽 가방" />
+  <!-- 배포 시 실제 https:// 도메인 전체 주소로 교체 -->
+  <meta property="og:image" content="https://example.com/samples/pdp-leather-bag/assets/img/og.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="소요 SOYO · 미니 크로스백 「산책」" />
+  <meta name="twitter:description" content="가볍게 들고 나가는 작은 가죽 가방" />
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preload" href="assets/fonts/KyoboHand.woff" as="font" type="font/woff" crossorigin />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="소요 SOYO 처음으로">
+        <span class="logo__en">SOYO</span>
+        <span class="logo__ko">소요</span>
+      </a>
+      <nav class="nav" aria-label="상품 상세 메뉴">
+        <a href="#points">특징</a>
+        <a href="#detail">디테일</a>
+        <a href="#styling">스타일링</a>
+        <a href="#color">컬러</a>
+        <a href="#size">사이즈</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#" class="btn btn--primary btn--sm header__cta" data-sample-action="buy">구매하러 가기</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. 히어로 -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <div class="hero__panel">
+            <p class="eyebrow">SOYO · MINI CROSSBODY</p>
+            <h1 class="hero__title" id="hero-title">
+              <span class="hero__lead nw">가볍게 나서는 날,</span><br /><span class="hero__name">산책</span>
+            </h1>
+            <p class="hero__sub">
+              지갑, 휴대폰, 립밤.<br />꼭 필요한 것만 담는 <span class="nw">작은 가죽 가방</span>
+            </p>
+
+            <div class="hero__meta">
+              <p class="hero__price"><span class="nw">89,000원</span></p>
+              <div class="hero__colors" role="group" aria-label="컬러 바로 보기">
+                <span class="hero__color-name" id="heroColorName">크림</span>
+                <div class="hero__dots">
+                  <button
+                    type="button"
+                    class="hero-dot is-active"
+                    data-hero-color="cream"
+                    data-color-label="크림"
+                    aria-label="크림 컬러 보기"
+                    aria-pressed="true"
+                  ><span class="hero-dot__swatch color-chip__dot--cream" aria-hidden="true"></span></button>
+                  <button
+                    type="button"
+                    class="hero-dot"
+                    data-hero-color="cognac"
+                    data-color-label="코냑"
+                    aria-label="코냑 컬러 보기"
+                    aria-pressed="false"
+                  ><span class="hero-dot__swatch color-chip__dot--cognac" aria-hidden="true"></span></button>
+                  <button
+                    type="button"
+                    class="hero-dot"
+                    data-hero-color="black"
+                    data-color-label="블랙"
+                    aria-label="블랙 컬러 보기"
+                    aria-pressed="false"
+                  ><span class="hero-dot__swatch color-chip__dot--black" aria-hidden="true"></span></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cta-pair hero__cta" id="heroCta">
+              <a href="#" class="btn btn--primary" data-sample-action="buy">구매하러 가기</a>
+              <a href="#" class="btn btn--outline" data-sample-action="kakao">카톡으로 문의하기</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <div class="media-frame media-frame--hero" data-hero-media>
+            <picture class="hero-media__picture">
+              <source media="(min-width: 768px)" srcset="assets/img/hero-model-wide.webp" />
+              <img
+                class="hero-media__poster"
+                src="assets/img/hero-model.webp"
+                alt="소요 미니 크로스백 산책 모델 착용 연출 예시"
+                width="960"
+                height="1200"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+            <video
+              class="hero-media__video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="assets/img/hero-model.webp"
+              data-src-mobile-webm="assets/video/hero.webm"
+              data-src-mobile-mp4="assets/video/hero.mp4"
+              data-poster-mobile="assets/img/hero-model.webp"
+              data-src-wide-webm="assets/video/hero-wide.webm"
+              data-src-wide-mp4="assets/video/hero-wide.mp4"
+              data-poster-wide="assets/img/hero-model-wide.webp"
+              aria-label="소요 미니 크로스백 산책 모델 착용 영상 연출 예시"
+            ></video>
+            <span class="media-tag" aria-hidden="true">연출 예시</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. 브랜드 한 줄 무드 -->
+    <section class="section section--alt mood" id="mood" aria-labelledby="mood-title">
+      <div class="container">
+        <div class="mood__head reveal">
+          <p class="section__index" aria-hidden="true">ATELIER MOOD</p>
+          <h2 class="mood__title" id="mood-title">
+            멀리 가지 않아도<br />기분 좋은 외출이 있어요.
+          </h2>
+          <p class="mood__sub">소요는 동네 공방에서 가방을 만듭니다.</p>
+        </div>
+
+        <figure class="mood__media reveal">
+          <div class="media-frame media-frame--mood">
+            <img
+              src="assets/img/mood-workshop.webp"
+              alt="따뜻한 햇살이 드는 동네 가죽 공방 작업대 위 소요 코냑 미니 크로스백 연출 예시"
+              width="1248"
+              height="832"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="media-tag" aria-hidden="true">연출 예시</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. 포인트 3가지 -->
+    <section class="section points" id="points" aria-labelledby="points-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index" aria-hidden="true">01 — 03</p>
+          <h2 class="section__title" id="points-title">작지만, 챙길 건 다 챙겨요</h2>
+        </header>
+
+        <ol class="points__grid">
+          <li class="point-item reveal">
+            <span class="point-item__num" aria-hidden="true">01</span>
+            <h3 class="point-item__title">가벼운 무게</h3>
+            <p class="point-item__body">
+              <span class="nw">약 380g.</span> 하루 종일 메도 <span class="nw">어깨가 편해요.</span>
+            </p>
+          </li>
+          <li class="point-item reveal">
+            <span class="point-item__num" aria-hidden="true">02</span>
+            <h3 class="point-item__title">나눠 담는 수납</h3>
+            <p class="point-item__body">
+              안쪽 포켓 2개와 카드 칸으로 자주 꺼내는 물건을 <span class="nw">따로 둬요.</span>
+            </p>
+          </li>
+          <li class="point-item reveal">
+            <span class="point-item__num" aria-hidden="true">03</span>
+            <h3 class="point-item__title">길이 조절 스트랩</h3>
+            <p class="point-item__body">
+              크로스로도, 숄더로도. <span class="nw">5단계로</span> <span class="nw">길이를 맞춰요.</span>
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. 디테일 클로즈업 4장 -->
+    <section class="section section--alt detail" id="detail" aria-labelledby="detail-title">
+      <div class="container">
+        <header class="section__head section__head--split reveal">
+          <div>
+            <p class="section__index" aria-hidden="true">CRAFT DETAILS</p>
+            <h2 class="section__title" id="detail-title">가까이서 보면</h2>
+          </div>
+          <p class="section__note">연출 예시</p>
+        </header>
+
+        <div class="detail__grid">
+          <figure class="detail-card reveal">
+            <div class="media-frame media-frame--square">
+              <img
+                src="assets/img/detail-leather.webp"
+                alt="부드러운 소가죽 결과 정교한 스티치 클로즈업 연출 예시"
+                width="900"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="detail-card__caption">
+              <span class="detail-card__label">가죽</span>
+              <p class="detail-card__text">쓸수록 손에 익는 소가죽</p>
+            </figcaption>
+          </figure>
+
+          <figure class="detail-card reveal">
+            <div class="media-frame media-frame--square">
+              <img
+                src="assets/img/detail-hardware.webp"
+                alt="차분한 무광 금속 D링 장식과 지퍼 풀탭 클로즈업 연출 예시"
+                width="900"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="detail-card__caption">
+              <span class="detail-card__label">장식</span>
+              <p class="detail-card__text">무광 금속 장식으로 차분하게</p>
+            </figcaption>
+          </figure>
+
+          <figure class="detail-card reveal">
+            <div class="media-frame media-frame--square">
+              <img
+                src="assets/img/detail-lining.webp"
+                alt="소지품이 잘 보이는 밝은 안감 내부 클로즈업 연출 예시"
+                width="900"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="detail-card__caption">
+              <span class="detail-card__label">안감</span>
+              <p class="detail-card__text">물건이 잘 보이는 밝은 안감</p>
+            </figcaption>
+          </figure>
+
+          <figure class="detail-card reveal">
+            <div class="media-frame media-frame--square">
+              <img
+                src="assets/img/detail-strap.webp"
+                alt="꼬임 없이 매끈하게 떨어지는 가죽 스트랩 클로즈업 연출 예시"
+                width="900"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="detail-card__caption">
+              <span class="detail-card__label">스트랩</span>
+              <p class="detail-card__text">꼬임 없이 매끈한 가죽 스트랩</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 스타일링 3컷 -->
+    <section class="section styling" id="styling" aria-labelledby="styling-title">
+      <div class="container">
+        <header class="section__head section__head--split reveal">
+          <div>
+            <p class="section__index" aria-hidden="true">STYLING LOOKBOOK</p>
+            <h2 class="section__title" id="styling-title">이렇게 들어요</h2>
+          </div>
+          <p class="section__note">연출 예시 <span class="nw">(AI 생성 이미지)</span></p>
+        </header>
+
+        <div class="styling__grid">
+          <figure class="styling-card reveal">
+            <div class="media-frame media-frame--look">
+              <img
+                src="assets/img/styling-1.webp"
+                alt="출근길 셔츠에 산책 미니 크로스백을 맨 스타일링 연출 예시"
+                width="900"
+                height="1200"
+                loading="eager"
+                decoding="sync"
+              />
+            </div>
+            <figcaption class="styling-card__caption">
+              <span class="styling-card__num" aria-hidden="true">01</span>
+              <span class="styling-card__text">출근길 셔츠에</span>
+            </figcaption>
+          </figure>
+
+          <figure class="styling-card reveal">
+            <div class="media-frame media-frame--look">
+              <img
+                src="assets/img/styling-2.webp"
+                alt="주말 니트에 산책 미니 크로스백을 맨 스타일링 연출 예시"
+                width="900"
+                height="1200"
+                loading="eager"
+                decoding="sync"
+              />
+            </div>
+            <figcaption class="styling-card__caption">
+              <span class="styling-card__num" aria-hidden="true">02</span>
+              <span class="styling-card__text">주말 니트에</span>
+            </figcaption>
+          </figure>
+
+          <figure class="styling-card reveal">
+            <div class="media-frame media-frame--look">
+              <img
+                src="assets/img/styling-3.webp"
+                alt="저녁 산책 코트에 산책 미니 크로스백을 맨 스타일링 연출 예시"
+                width="900"
+                height="1200"
+                loading="eager"
+                decoding="sync"
+              />
+            </div>
+            <figcaption class="styling-card__caption">
+              <span class="styling-card__num" aria-hidden="true">03</span>
+              <span class="styling-card__text">저녁 산책 코트에</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 컬러 3종 -->
+    <section class="section section--alt color-sec" id="color" aria-labelledby="color-title">
+      <div class="container">
+        <header class="section__head section__head--center reveal">
+          <p class="section__index" aria-hidden="true">COLOR PALETTE</p>
+          <h2 class="section__title" id="color-title">세 가지 색</h2>
+        </header>
+
+        <div class="color-stage reveal">
+          <figure class="color-stage__viewer">
+            <div class="media-frame media-frame--product">
+              <img
+                id="colorImage"
+                src="assets/img/color-cream.webp"
+                alt="소요 미니 크로스백 산책 크림 컬러 제품 사진 연출 예시"
+                width="1152"
+                height="864"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="media-tag" aria-hidden="true">연출 예시</span>
+            </div>
+          </figure>
+
+          <div class="color-stage__controls">
+            <div class="color-chips" role="group" aria-label="가방 컬러 선택">
+              <button
+                type="button"
+                class="color-chip is-active"
+                data-color="cream"
+                data-src="assets/img/color-cream.webp"
+                data-alt="소요 미니 크로스백 산책 크림 컬러 제품 사진 연출 예시"
+                aria-pressed="true"
+              >
+                <span class="color-chip__dot color-chip__dot--cream" aria-hidden="true"></span>
+                <span class="color-chip__name">크림</span>
+              </button>
+              <button
+                type="button"
+                class="color-chip"
+                data-color="cognac"
+                data-src="assets/img/color-cognac.webp"
+                data-alt="소요 미니 크로스백 산책 코냑 컬러 제품 사진 연출 예시"
+                aria-pressed="false"
+              >
+                <span class="color-chip__dot color-chip__dot--cognac" aria-hidden="true"></span>
+                <span class="color-chip__name">코냑</span>
+              </button>
+              <button
+                type="button"
+                class="color-chip"
+                data-color="black"
+                data-src="assets/img/color-black.webp"
+                data-alt="소요 미니 크로스백 산책 블랙 컬러 제품 사진 연출 예시"
+                aria-pressed="false"
+              >
+                <span class="color-chip__dot color-chip__dot--black" aria-hidden="true"></span>
+                <span class="color-chip__name">블랙</span>
+              </button>
+            </div>
+            <p class="color-stage__note">모니터에 따라 실제 색과 조금 다를 수 있어요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 사이즈·사양 + 들어가는 것 -->
+    <section class="section spec" id="size" aria-labelledby="size-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index" aria-hidden="true">SPECIFICATION</p>
+          <h2 class="section__title" id="size-title">사이즈</h2>
+        </header>
+
+        <div class="spec__layout">
+          <dl class="spec__table reveal">
+            <div class="spec__row">
+              <dt>크기</dt>
+              <dd><span class="nw">가로 22 × 세로 15</span> <span class="nw">× 폭 7cm</span></dd>
+            </div>
+            <div class="spec__row">
+              <dt>스트랩</dt>
+              <dd><span class="nw">105~125cm</span> <span class="nw">(5단계 조절)</span></dd>
+            </div>
+            <div class="spec__row">
+              <dt>무게</dt>
+              <dd><span class="nw">약 380g</span></dd>
+            </div>
+            <div class="spec__row">
+              <dt>소재</dt>
+              <dd><span class="nw">겉 소가죽</span> / <span class="nw">안감 면 혼방</span></dd>
+            </div>
+            <div class="spec__row">
+              <dt>구성</dt>
+              <dd>가방, 더스트백</dd>
+            </div>
+          </dl>
+
+          <aside class="spec__side reveal" aria-label="치수 도면 및 수납 예시">
+            <div class="spec__diagram" aria-hidden="true">
+              <svg viewBox="0 0 320 184" width="320" height="184" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Front elevation -->
+                <rect x="34" y="42" width="156" height="106" rx="16" stroke="currentColor" stroke-width="1.25" />
+                <line x1="48" y1="54" x2="176" y2="54" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.55" />
+                <!-- Width measurement: 22cm -->
+                <line x1="34" y1="22" x2="190" y2="22" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <line x1="34" y1="17" x2="34" y2="27" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <line x1="190" y1="17" x2="190" y2="27" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <text x="112" y="15" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.82">22 cm</text>
+                <!-- Height measurement: 15cm -->
+                <line x1="16" y1="42" x2="16" y2="148" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <line x1="11" y1="42" x2="21" y2="42" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <line x1="11" y1="148" x2="21" y2="148" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <text x="16" y="168" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.82">15 cm</text>
+                <!-- Side elevation -->
+                <rect x="228" y="42" width="52" height="106" rx="12" stroke="currentColor" stroke-width="1.25" />
+                <line x1="254" y1="42" x2="254" y2="58" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+                <!-- Depth measurement: 7cm -->
+                <line x1="228" y1="164" x2="280" y2="164" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <line x1="228" y1="159" x2="228" y2="169" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <line x1="280" y1="159" x2="280" y2="169" stroke="currentColor" stroke-width="0.9" opacity="0.7" />
+                <text x="254" y="180" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.82">7 cm</text>
+              </svg>
+            </div>
+
+            <div class="fits">
+              <h3 class="fits__title">들어가는 것</h3>
+              <ul class="fits__list">
+                <li><span>장지갑</span></li>
+                <li><span><span class="nw">6.7인치</span> 휴대폰</span></li>
+                <li><span><span class="nw">립밤·이어폰</span> <span class="nw">케이스</span></span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 관리 & 9. 배송·교환 -->
+    <section class="section section--alt guide" id="guide" aria-label="관리 및 배송·교환 안내">
+      <div class="container guide__grid">
+        <article class="guide__block reveal" aria-labelledby="care-title">
+          <p class="section__index" aria-hidden="true">CARE</p>
+          <h2 class="guide__title" id="care-title">관리</h2>
+          <ul class="guide__list">
+            <li>비에 젖으면 마른 천으로 눌러 닦고 <span class="nw">그늘에서</span> <span class="nw">말려 주세요.</span></li>
+            <li>보관할 때는 더스트백에 넣고 안에 종이를 채워 <span class="nw">모양을 지켜 주세요.</span></li>
+            <li>오염은 가죽 전용 클리너를 <span class="nw">써 주세요.</span></li>
+          </ul>
+        </article>
+
+        <article class="guide__block reveal" aria-labelledby="shipping-title">
+          <p class="section__index" aria-hidden="true">SHIPPING &amp; EXCHANGE</p>
+          <h2 class="guide__title" id="shipping-title"><span class="nw">배송·교환</span></h2>
+          <dl class="guide__dl">
+            <div class="guide__dl-item">
+              <dt>배송</dt>
+              <dd>결제 후 영업일 기준 <span class="nw">2~3일 안에</span> 출고돼요.</dd>
+            </div>
+            <div class="guide__dl-item">
+              <dt><span class="nw">교환·반품</span></dt>
+              <dd>받은 날부터 <span class="nw">7일 안에</span> 카톡으로 알려 주세요. <span class="nw">사용 흔적이</span> <span class="nw">있으면 어려워요.</span></dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section class="section faq-sec" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <header class="section__head section__head--center reveal">
+          <p class="section__index" aria-hidden="true">Q &amp; A</p>
+          <h2 class="section__title section__title--latin" id="faq-title">FAQ</h2>
+        </header>
+
+        <div class="faq-list reveal">
+          <details class="faq">
+            <summary>아이패드 미니도 들어가나요?</summary>
+            <p>아니요. 휴대폰과 작은 소지품용 크기예요.</p>
+          </details>
+          <details class="faq">
+            <summary>가죽 냄새가 나나요?</summary>
+            <p>처음에는 가죽 특유의 냄새가 날 수 있고, 바람이 통하는 곳에 두면 줄어들어요.</p>
+          </details>
+          <details class="faq">
+            <summary>선물 포장이 되나요?</summary>
+            <p>주문할 때 메모에 적어 주시면 더스트백과 쇼핑백에 담아 보내드려요.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. 마지막 CTA -->
+    <section class="closing" id="closing" aria-labelledby="closing-title">
+      <div class="container container--narrow closing__inner reveal">
+        <p class="closing__eyebrow" aria-hidden="true">SOYO · SANCHAEK</p>
+        <h2 class="closing__title" id="closing-title">
+          오늘 산책에<br />함께 나가 볼까요?
+        </h2>
+        <div class="cta-pair closing__cta">
+          <a href="#" class="btn btn--light" data-sample-action="buy">구매하러 가기</a>
+          <a href="#" class="btn btn--light-outline" data-sample-action="kakao">카톡으로 문의하기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand" aria-hidden="true">SOYO</p>
+      <p class="footer__copy">
+        <span class="nw">소요 SOYO</span> <span class="nw">(가상 브랜드)</span> · 이 페이지는 삐삐 스튜디오 포트폴리오 샘플입니다. <span class="nw">가격·사양은</span> 예시 값이에요.
+      </p>
+      <p class="footer__note">사진은 AI로 만든 연출 예시입니다.</p>
+    </div>
+  </footer>
+
+  <!-- 모바일 하단 고정 구매 바 (CTA 2개 같은 폭 2열) -->
+  <div class="mbar" id="mbar" aria-label="빠른 구매 및 문의">
+    <div class="mbar__inner">
+      <a href="#" class="btn btn--primary btn--mbar" data-sample-action="buy">구매하러 가기</a>
+      <a href="#" class="btn btn--outline btn--mbar" data-sample-action="kakao">카톡으로 문의하기</a>
+    </div>
+  </div>
+
+  <!-- 샘플 링크 클릭 시 안내 토스트 (숨김 기본) -->
+  <div class="toast" id="sampleToast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
