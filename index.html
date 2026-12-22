@@ -18,7 +18,7 @@
   <meta name="theme-color" content="#DCE1E3">
   <link rel="preload" href="fonts/Paperlogy-5Medium.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body class="flat">
   <canvas id="stage" aria-hidden="true"></canvas>
@@ -53,15 +53,16 @@
         <ol class="steps" id="steps">
           <li><h2>순서부터 그립니다</h2><p>손님이 무엇을 먼저 궁금해할지 듣고, 보여 줄 순서와 문구를 정해요. 확인받은 뒤에 다음으로 넘어갑니다.</p></li>
           <li><h2>사진과 글을 얹습니다</h2><p>업종에 맞는 색과 글꼴을 고르고, 사진이 가장 좋아 보이는 자리를 찾아요.</p></li>
-          <li><h2>버튼이 움직입니다</h2><p>메뉴, 예약, 문의를 연결해요. 견적 계산이나 관리 화면도 여기서 붙입니다.</p></li>
-          <li><h2><span data-shop>우리 가게</span>, 완성</h2><p>휴대폰과 PC에서 줄바꿈, 버튼, 속도를 확인하고 엽니다. <span class="fine">마우스로 잡고 돌려 보세요.</span></p></li>
+          <li><h2>버튼이 움직입니다</h2><p>메뉴, 예약, 문의를 연결해요. <span class="nw">견적 계산이나</span> 관리 화면도 여기서 붙입니다.</p></li>
+          <li><h2><span data-shop>우리 가게</span>, 완성</h2><p>휴대폰과 PC에서 줄바꿈, 버튼, 속도를 확인하고 엽니다. <span class="fine">마우스로 잡고 돌려 보세요.</span><span class="fine-t">옆으로 밀어서 돌려 보세요.</span></p></li>
         </ol>
+        <div class="segs" id="segs" role="group" aria-label="단계 고르기"><button type="button">순서</button><button type="button">디자인</button><button type="button">기능</button><button type="button">완성</button></div>
       </div></div>
     </section>
 
     <section class="works" data-track="works" aria-labelledby="works-h">
       <div class="pin"><div class="wrap works__in">
-        <h2 class="works__h" id="works-h">이렇게 만들었습니다</h2>
+        <h2 class="works__h" id="works-h">이렇게 만들었습니다</h2><p class="count" aria-hidden="true"><b id="count">1</b> / 9</p>
         <ol class="demos" id="demos"></ol>
         <div class="dots" id="dots" role="group" aria-label="작업 고르기"></div>
       </div></div>
@@ -75,7 +76,7 @@
           <dl class="bill">
             <div><dt>상품 상세페이지<small>쇼핑몰, 스마트스토어 상품 하나</small></dt><dd><b>5</b>만 원부터</dd></div>
             <div><dt>랜딩페이지<small>광고, 이벤트, 상품 하나를 <span class="nw">위한 한 장</span></small></dt><dd><b>10</b>만 원부터</dd></div>
-            <div><dt>홈페이지<small>소개, 메뉴, 오시는 길까지 3~5페이지</small></dt><dd><b>30</b>만 원부터</dd></div>
+            <div><dt>홈페이지<small>소개, 메뉴, 오시는 길까지 <span class="nw">3~5페이지</span></small></dt><dd><b>30</b>만 원부터</dd></div>
             <div><dt>리뉴얼, 기능 추가<small>예약, 견적, 관리 화면 등</small></dt><dd>별도 협의</dd></div>
           </dl>
           <dl class="opts">
@@ -106,6 +107,6 @@
       <p class="note">복사한 내용을 보고 오신 플랫폼 채팅창에 <span class="nw">붙여넣어 주세요.</span></p>
     </form>
   </dialog>
-  <script src="js/app.js" defer></script>
+  <script src="js/app.js?v=3" defer></script>
 </body>
 </html>
